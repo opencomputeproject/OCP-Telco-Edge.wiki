@@ -1,0 +1,140 @@
+==Welcome==
+
+:Welcome to the OCP ''openEDGE'' Subproject.
+
+:This Project is open to the public and we welcome all those who would like to be involved.
+
+:Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+
+==Project Leadership==
+
+====Steering Committee Representative====
+
+*[mailto:craig.white@ocproject.net Craig White] (Nokia)
+
+====Telco Project Leads====
+
+*[mailto:loren.staley@ocproject.net Loren Staley] (Edgecore)
+*[mailto:ocp.rchecker@gmail.com Ripin Checker] (Cisco)
+
+====EDGE Subproject Leads====
+*[mailto:john.kaczala@ocproject.net John Kaczala] (Nokia)
+
+==Documents==
+* [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/efc372f50a8e970485ec0b4da95fea1675023c2b.pdf Charter]
+* OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
+
+== Specs and Designs ==
+* Released Specifications (OCP Approved contributions)
+*[https://www.opencompute.org/documents/open-edge-chassis-ocp-contribution-v1-4-pdf Nokia Open Edge Chassis Specification v1.4]
+*[http://files.opencompute.org/oc/public.php?service=files&t=a7a304edca2ce8b587198587c28f30cc&download Nokia Open Edge 3U Chassis Design Files]
+*[https://www.opencompute.org/contributions?query=Nokia%20Open%20Edge%202U%20Chassis&page=1&configure%5BfacetFilters%5D%5B0%5D=archived%3Afalse Nokia Open Edge 2U Chassis Design Files]
+*[https://www.opencompute.org/documents/open-edge-rmc-ocp-contribution-v0-2-2-pdf Nokia Open Edge RMC Specification]
+*[https://www.opencompute.org/contributions?query=Nokia%20Open%20Edge%20RMC&page=1&configure%5BfacetFilters%5D%5B0%5D=archived%3Afalse Nokia Open Edge RMC Design Files]
+
+* Released Specifications (OCP Inspired contributions)
+*[https://www.opencompute.org/documents/open-edge-server-ocp-contribution-v1-0-pdf Nokia Open Edge Server Specification v1.0]
+*[https://www.opencompute.org/documents/ww-ep100-open-edge-server-ocp-contribution-v03-pdf Wiwynn EP100-S1 1U openEDGE Server Design Specification v0.3]
+*[https://www.opencompute.org/documents/es200-edge-server-ocp-contribution-v0-2-pdf Wiwynn ES200 2U Edge Server Design Specification v0.2]
+*[https://www.opencompute.org/documents/open-edge-switch-specification-v0-5-2-pdf Nokia Open Edge Switch Specification v0.6]
+
+* Whitepaper/Case Study Contributions (IC Approved)
+*[http://files.opencompute.org/oc/public.php?service=files&t=32e6b8ffca7e964ec65de17ec435a9fc&download Nokia - Whitepaper: Open Edge Solution Blueprint]
+*[http://files.opencompute.org/oc/public.php?service=files&t=910b569db2625ead5ecaf4a70684403e&download Nokia - Whitepaper: Next Generation Open Edge Server designs 0.1]
+*[https://www.opencompute.org/documents/open-edge-use-case-cloud-ran-white-paper-v03-pdf Nokia - Whitepaper: Open edge use case - CloudRAN]
+*[https://www.opencompute.org/documents/advanced-cooling-concepts-for-open-edge-servers-moving-towards-more-sustainable-and-efficient-solutions-white-paper-v-0-4-pdf-1 Nokia - White Paper, Advanced Cooling Concepts for Open Edge Servers]
+
+* Under Community Review (Applying for Accepted)
+
+* Under Community Review (Applying for Inspired)
+*[http://files.opencompute.org/oc/public.php?service=files&t=b9d4b01a283b2259c5db1fc42d9f54a2&download Flex 1200W AC EDGE Power Supply Design Specification v1.0]
+*[http://files.opencompute.org/oc/public.php?service=files&t=83d8b31dc1dde0581bb7f57de8fd1ecd&download Flex 1200W DC EDGE Power Supply Design Specification v1.0]
+*[http://files.opencompute.org/oc/public.php?service=files&t=d10d526e0ba4304df8457cbd37dadcae&download Flex 2000W AC EDGE Power Supply Design Specification v1.0]
+*[http://files.opencompute.org/oc/public.php?service=files&t=49dbef8fd9211e8648f2bf2daac64c1f&download Flex 2000W DC EDGE Power Supply Design Specification v1.0]
+*[http://files.opencompute.org/oc/public.php?service=files&t=ac831e5481cb7cdb1f3278b27cdca875&download Ampere Computing Hawk Motherboard Design Specification v1.1]
+*[http://files.opencompute.org/oc/public.php?service=files&t=c2dc2bee9f5228eb84104b3662497263&download Nokia Open Edge Server Sled Specification w/ Intel Xeon SP 3rd gen v0.1] 
+
+* Whitepaper/Case Study Contributions (Under Community Review)
+
+==Get Involved==
+
+*[https://ocp-all.groups.io/g/OCP-Edge Mailing list]
+*[https://www.opencompute.org/projects/edge OCP website]
+*[http://opencompute.org/projects/projects-calendar/ OCP Calendar]
+
+==Regular Project Calls==
+
+This project meets monthly, at alternating times (please check the call calendar).
+
+*[https://www.opencompute.org/projects/telco Call Calendar]
+*[https://global.gotomeeting.com/join/799998101  Call Link]
+
+* 2nd Tuesday of the Month (12pm-1pm CST / UTC-6)
+
+==Recordings from Past Calls==
+*[https://www.youtube.com/watch?v=2_kXX6NF88o Aug 8, 2023]
+*[https://www.youtube.com/watch?v=ByySRXC1jFA July 11, 2023]
+*[https://www.youtube.com/watch?v=hc24sp12Xjc June 13, 2023]
+*[https://www.youtube.com/watch?v=qTfGVMf4Fhg May 9, 2023]
+*[https://www.youtube.com/watch?v=8XbY0DIPNeY April 11, 2023]
+*[https://www.youtube.com/watch?v=1TOIJYaOOh4 February 14, 2023]
+*[https://www.youtube.com/watch?v=HgoXY26UWxw March 8th, 2022]
+*[https://www.youtube.com/watch?v=YDWE0kCZgZg February 8th, 2022]
+*[https://www.youtube.com/watch?v=2bth09VT4pU January 11th, 2022]
+*[https://www.youtube.com/watch?v=vE9Sn4rT47g October 12th, 2021]
+*[https://www.youtube.com/watch?v=ezw5dfoKa0o September 14th, 2021]
+*[https://www.youtube.com/watch?v=37_iudNpew0 August 10th, 2021]
+*[https://www.youtube.com/watch?v=ZqUO6Avm0Yw July 7th, 2021]
+*[https://www.youtube.com/watch?v=cw10YQI62T8 June 3rd, 2021]
+*[https://www.youtube.com/watch?v=Tg3Ap3D6gHY May 11th, 2021]
+*[https://www.youtube.com/watch?v=fBiRTHMIa7w April 13th, 2021]
+*[https://www.youtube.com/watch?v=Dd-OisIMh2g February 9th, 2021] - Presentation: [http://files.opencompute.org/oc/public.php?service=files&t=fc2acc241a8d3a16a9cc6ac5073b62a1&download FlexPower OCP Edge Power Supplies (Jim Nelson, flex)]
+*[https://www.youtube.com/watch?v=p-1w63mfNEM January 12th, 2021]
+*[https://www.youtube.com/watch?v=xJOiRfgXJus December 8th, 2020] - Presentation: [http://files.opencompute.org/oc/public.php?service=files&t=3738f640217f5627f7bfa082cd664345&download Transport as Edge Use Case (Andy Billington, Rail Baltica)]
+*[https://www.youtube.com/watch?v=gkCAGYfEU8Y October 13th, 2020]
+*[https://www.youtube.com/watch?v=1lxEzJlIcSg August 11th, 2020]
+*[https://www.youtube.com/watch?v=qG34QGTBxuA July 14th, 2020]
+*[https://www.youtube.com/watch?v=wGIxw7E9RTE&feature=youtu.be May 11th, 2020] - Presentation: [http://files.opencompute.org/oc/public.php?service=files&t=9f5817360ef554952b8e73ebe2d3c103&download OpenEdge Sled Switch for Nokia AirFrame Team] 
+*[https://www.youtube.com/watch?v=7K5UP3h9juE&feature=youtu.be April 14th, 2020]
+*[https://www.youtube.com/watch?v=IORKLMSikAA&feature=youtu.be January 14th, 2020]  - Presentations: [http://files.opencompute.org/oc/public.php?service=files&t=fa788937b819e18c19800ba69c3d5c83 MiTAC - Aowanda OpenEdge Server proposal] --- [http://files.opencompute.org/oc/public.php?service=files&t=6978b6cb27d67a397a8995abc3449348 WNC/Wiwynn -  Networking Sled V1 20200114]
+*[https://www.youtube.com/watch?v=-oZAznoj0VQ&feature=youtu.be November 11th, 2019]
+*[https://www.youtube.com/watch?v=BNH4PoiEJzg&feature=youtu.be September 10th, 2019]
+*[https://www.youtube.com/watch?v=szQS14CNwNQ&feature=youtu.be August 13th, 2019] - Presentations from the August 13, 2019 Meeting: [https://docs.google.com/document/d/147lU2flwwcl97a1tUhUfgmP2NpOLLV3vZebrsE0EzwM/edit?ts=5d515bbe AT&T - openEDGE Sled Base Specs] --- [http://files.opencompute.org/oc/public.php?service=files&t=5384e7da8894e2c67da179e0e72ff79f&download Intel - OpenRMC for openEDGE]
+*[https://www.youtube.com/watch?v=PeesWs9BiHM&feature=youtu.be July 22nd, 2019]
+*[https://www.youtube.com/watch?v=AnL6rGhywcA&feature=youtu.be July 9th, 2019] - Presentations from the June 9, 2019 Meeting: [http://files.opencompute.org/oc/public.php?service=files&t=e8d7ced911774c8d3cef1fc47892e654&download Inventus Power]
+*[https://www.youtube.com/watch?v=D78ZEZVU2II&feature=youtu.be June 25th, 2019]
+*[https://www.youtube.com/watch?v=KES34EA7J08&feature=youtu.be May 14th, 2019] - Presentations from the May 14, 2019 Meeting: [http://files.opencompute.org/oc/public.php?service=files&t=2c196ae329b1730147ccb96917b7593e&download ADLINK] [http://files.opencompute.org/oc/public.php?service=files&t=f71278de814102cc739f3cd09137b9b2&download Wiwynn]
+*[https://www.youtube.com/watch?v=eJB6m-0C2rM&feature=youtu.be April 9th, 2019]
+*[https://www.youtube.com/watch?v=S0MxFTzArHk&feature=youtu.be January 28th, 2019]
+*[https://www.youtube.com/watch?v=12PBjFvrFK4&feature=youtu.be January 8th, 2019]
+*[https://www.youtube.com/watch?v=i9b1rXhybqA&feature=youtu.be December 11th, 2018]
+*[https://www.youtube.com/watch?v=lrMWqs5NfpE&feature=youtu.be November 26th, 2018]
+*[https://www.youtube.com/watch?v=bM8A8305s_k&feature=youtu.be November 13th, 2018]
+
+==Face to Face Meetings==
+
+* openEDGE Workshop @ Flex: February 12th, 2020 
+*[https://www.dropbox.com/sh/v9qatgdv4jfk12o/AADLi_gj0Sl7IEkYuiD0ulnNa?dl=0 Pictures]
+*Presentations:
+::-[http://files.opencompute.org/oc/public.php?service=files&t=ce021510c669a876b50dc079e5faa9b2&download openEDGE Workshop Agenda]
+*[http://files.opencompute.org/oc/public.php?service=files&t=2af67f3e3131a992c37480856c564c98&download openEDGE Overview - Mike Moore - Nokia]
+*[http://files.opencompute.org/oc/public.php?service=files&t=a6abb7fa8f6556a01615604a65ff1bc2&download Hawk Motherboard Overview - Sanjeev Shalia - Ampere]
+*[http://files.opencompute.org/oc/public.php?service=files&t=25900a16f8ce42b59eea75e75b16b28d&download Networking Sled Proposal - Cheer Ko - WNC]
+*[http://files.opencompute.org/oc/public.php?service=files&t=b9829c2c929922fc5cda75b10ec21488&download openEDGE Battery Backup Unit - Howard Granat - Inventus]
+*[http://files.opencompute.org/oc/public.php?service=files&t=8dc0f2c9d6ea57aa39875d1f3c9bd5dd&download Edge Use Cases - Rajeev Sharma - Open Compute Project]
+*[http://files.opencompute.org/oc/public.php?service=files&t=0b35f7a073379fbdce8c05fdd8b540bc&download Open Composable Disaggregated Infrastructure - Mark Miquelon - Western Digital]
+
+* [https://www.youtube.com/watch?v=NxQhD8Dmc2c openEDGE Workshop @ Nokia: February 11th, 2019]
+
+==Monthly Virtual Team Meeting Content==
+
+* StarlingX : October 10th, 2023 - Ildiko Vancsa
+
+*[https://drive.google.com/file/d/1Cwalbu2021ZhHVn0uc6oewpaVdD420BB/view?usp=sharing StarlingX Project Overview - Ildiko Vancsa - Director of Community Open Infrastructure Foundation]
+
+#https://www.starlingx.io
+#https://openinfra.dev/ptg/
+#https://wiki.openstack.org/wiki/Starlingx/Meetings#7am_Pacific_-_Technical_Steering_Committee_.26_Community_Call
+
+* Telco/Edge at 2023 OCP Global Summit: October 18th, 2023
+*[https://www.youtube.com/playlist?list=PLAG-eekRQBShUMcFbLjXeq2YkERu-B_Jc OCP Global Summit San Jose Telco/Edge Presentation Videos - YouTube Playlist ]
